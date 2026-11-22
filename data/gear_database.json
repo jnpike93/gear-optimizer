@@ -1,6 +1,6 @@
 {
-  "version": 20261115,
-  "last_updated": "2026-11-15T05:44:42.982Z",
+  "version": 20261122,
+  "last_updated": "2026-11-22T05:57:45.316Z",
   "activities": {
     "k_ril_tsutsaroth_ranged": {
       "id": "k_ril_tsutsaroth_ranged",
@@ -6190,7 +6190,8 @@
         "cape": [
           21295,
           22114,
-          6570
+          6570,
+          6568
         ],
         "ammo": [
           22947,
@@ -6894,7 +6895,8 @@
         "cape": [
           22114,
           6570,
-          29289
+          29289,
+          6568
         ],
         "ammo": [
           20220
@@ -11683,6 +11685,7 @@
         ],
         "weapon": [
           20997,
+          34681,
           12926,
           25865,
           28869,
@@ -11710,6 +11713,7 @@
         ],
         "ammo": [
           33595,
+          34696,
           33589,
           11212,
           21326,
@@ -15044,7 +15048,7 @@
         ],
         "weapon": [
           20997,
-          12926,
+          34681,
           21902,
           26374,
           25865,
@@ -15061,6 +15065,7 @@
         "ammo": [
           33595,
           21944,
+          34696,
           11212,
           9242,
           33589,
@@ -18751,27 +18756,22 @@
           "optional": false
         },
         {
-          "id": 3144,
+          "id": 4417,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4417,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4417,
           "qty": 1,
           "optional": false
         },
         {
           "id": 27281,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 4417,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 4417,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 4417,
           "qty": 1,
           "optional": false
         }
@@ -23395,6 +23395,7 @@
           2497
         ],
         "weapon": [
+          34681,
           12926,
           21902,
           868,
@@ -23411,11 +23412,12 @@
           23197
         ],
         "ammo": [
+          34696,
           21946,
           28878,
           28991,
-          9144,
           28872,
+          9144,
           11875,
           9143,
           22947,
@@ -23445,6 +23447,9 @@
           11771,
           25975,
           22975
+        ],
+        "special": [
+          12926
         ]
       },
       "inventory": [
@@ -24599,6 +24604,7 @@
         ],
         "weapon": [
           20997,
+          34681,
           25865,
           12926,
           26374,
@@ -30158,7 +30164,8 @@
           20226,
           20229,
           20232,
-          20235
+          20235,
+          22945
         ],
         "body": [
           4091,
@@ -34084,6 +34091,403 @@
         }
       ]
     },
+    "slayer_dark_beast_melee": {
+      "id": "slayer_dark_beast_melee",
+      "name": "Dark beast (Melee)",
+      "category": "Slayer",
+      "style": "Melee",
+      "slots": {
+        "shield": [
+          22322,
+          23630,
+          24749,
+          25075,
+          12954,
+          19722,
+          20140
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ],
+        "hands": [
+          22981,
+          7462,
+          11133
+        ],
+        "boots": [
+          31088,
+          13239,
+          11840,
+          29806,
+          28805,
+          21733
+        ],
+        "ring": [
+          28307,
+          11773,
+          25975
+        ],
+        "head": [
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076
+        ],
+        "cape": [
+          21295,
+          6570,
+          13124
+        ],
+        "body": [
+          29932,
+          26384,
+          11832,
+          29280
+        ],
+        "legs": [
+          29935,
+          26386,
+          11834,
+          29283
+        ],
+        "weapon": [
+          22325,
+          22486,
+          28338,
+          22324,
+          26219,
+          29796,
+          12006,
+          11889,
+          4151
+        ],
+        "neck": [
+          29801,
+          19553,
+          1725,
+          6585,
+          1704
+        ],
+        "special": [
+          13652,
+          29577,
+          27690,
+          5698
+        ]
+      },
+      "inventory": [
+        {
+          "id": 11806,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23685,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12695,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2436,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2440,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 18,
+          "optional": false
+        },
+        {
+          "id": 3024,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12791,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 562,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 560,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 565,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 6,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11866,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13116,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22986,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 6714,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12601,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "slayer_dark_beast_melee_prayer_bonus": {
+      "id": "slayer_dark_beast_melee_prayer_bonus",
+      "name": "Dark beast (Melee (Prayer bonus))",
+      "category": "Slayer",
+      "style": "Melee",
+      "slots": {
+        "shield": [
+          22322,
+          23630,
+          24749,
+          25075,
+          12954,
+          19722,
+          20140,
+          31081,
+          11283,
+          11284,
+          33186
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ],
+        "hands": [
+          22981,
+          7462,
+          11133,
+          11126,
+          21736
+        ],
+        "boots": [
+          31088,
+          13239,
+          28805,
+          29806,
+          21733,
+          11840,
+          22954
+        ],
+        "ring": [
+          28307,
+          11773,
+          12601,
+          22975,
+          25975
+        ],
+        "head": [
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          23230,
+          12931,
+          10828,
+          3751
+        ],
+        "cape": [
+          21295,
+          6570,
+          13124
+        ],
+        "body": [
+          28809,
+          9674,
+          5575,
+          544
+        ],
+        "legs": [
+          28811,
+          9676,
+          5576,
+          542
+        ],
+        "weapon": [
+          22325,
+          22486,
+          28338,
+          22324,
+          26219,
+          29796,
+          12006,
+          11889,
+          4151
+        ],
+        "neck": [
+          29801,
+          19553,
+          22986,
+          6585,
+          1704,
+          12257
+        ],
+        "special": [
+          11806,
+          13652,
+          29577,
+          27690,
+          5698
+        ]
+      },
+      "inventory": [
+        {
+          "id": 11806,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23685,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12695,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2436,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2440,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 18,
+          "optional": false
+        },
+        {
+          "id": 3024,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12791,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 562,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 560,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 565,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 6,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11866,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13116,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22986,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 6714,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12601,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
     "demonic_gorilla_melee": {
       "id": "demonic_gorilla_melee",
       "name": "Demonic gorilla (Melee)",
@@ -34362,6 +34766,7 @@
           2497
         ],
         "weapon": [
+          34681,
           20997,
           12926,
           25865,
@@ -35469,8 +35874,8 @@
           10499
         ],
         "weapon": [
+          34681,
           12926,
-          25849,
           25865,
           20997,
           4734,
@@ -35504,6 +35909,9 @@
           892,
           28872,
           11875
+        ],
+        "special": [
+          12926
         ]
       },
       "inventory": [
@@ -38061,7 +38469,7 @@
           "optional": false
         },
         {
-          "id": 12926,
+          "id": 34681,
           "qty": 1,
           "optional": false
         },
@@ -38304,7 +38712,7 @@
           "optional": false
         },
         {
-          "id": 12926,
+          "id": 34681,
           "qty": 1,
           "optional": false
         },
@@ -38596,7 +39004,8 @@
           27232
         ],
         "weapon": [
-          20997
+          20997,
+          12926
         ],
         "shield": [
           21000
@@ -38664,7 +39073,7 @@
           "optional": false
         },
         {
-          "id": 12926,
+          "id": 34681,
           "qty": 1,
           "optional": false
         },
@@ -38905,11 +39314,6 @@
         },
         {
           "id": 9242,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
           "qty": 1,
           "optional": false
         },
@@ -46762,521 +47166,6 @@
         }
       ]
     },
-    "hespori_entry_level": {
-      "id": "hespori_entry_level",
-      "name": "Hespori (Entry level)",
-      "category": "Bossing",
-      "style": "Melee",
-      "slots": {
-        "special": [
-          1215
-        ],
-        "head": [
-          10828,
-          3751
-        ],
-        "neck": [
-          6585,
-          1725,
-          1704
-        ],
-        "cape": [
-          6570,
-          29289
-        ],
-        "body": [
-          29022,
-          29043,
-          29067,
-          29846,
-          4720,
-          4892,
-          4893,
-          4894,
-          4895,
-          4896,
-          25515,
-          2503
-        ],
-        "legs": [
-          29025,
-          29045,
-          29070,
-          29847,
-          4751,
-          4970,
-          4971,
-          4972,
-          4973,
-          4722,
-          4898,
-          4899,
-          4900,
-          4901,
-          4759,
-          4994,
-          4995,
-          4996,
-          4997,
-          4730,
-          4922,
-          4923,
-          4924,
-          4925,
-          4974,
-          4902,
-          4998,
-          4926,
-          23633,
-          2497
-        ],
-        "weapon": [
-          28810,
-          4587
-        ],
-        "shield": [
-          12954,
-          19722,
-          20140,
-          8850
-        ],
-        "hands": [
-          7462,
-          11126
-        ],
-        "boots": [
-          11840,
-          29286,
-          3105
-        ],
-        "ring": [
-          11773,
-          11772
-        ],
-        "ammo": [
-          22947,
-          22945
-        ]
-      },
-      "inventory": [
-        {
-          "id": 863,
-          "qty": 12,
-          "optional": false
-        },
-        {
-          "id": 12701,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2446,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 952,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 1215,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 5343,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 25818,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12791,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "hespori_best_in_slot": {
-      "id": "hespori_best_in_slot",
-      "name": "Hespori (Best-in-slot)",
-      "category": "Bossing",
-      "style": "Melee",
-      "slots": {
-        "special": [
-          13652,
-          29577,
-          1215,
-          27690
-        ],
-        "head": [
-          26382,
-          29929,
-          23230
-        ],
-        "neck": [
-          29801,
-          19553
-        ],
-        "cape": [
-          21295,
-          6570
-        ],
-        "body": [
-          29932,
-          26384,
-          29022,
-          29043,
-          29067,
-          29846
-        ],
-        "legs": [
-          29935,
-          26386,
-          29025,
-          29045,
-          29070,
-          29847
-        ],
-        "weapon": [
-          22325,
-          22486,
-          12006,
-          29796,
-          28338,
-          4151
-        ],
-        "shield": [
-          22322,
-          23630,
-          24749,
-          25075,
-          12954,
-          19722,
-          20140
-        ],
-        "hands": [
-          22981,
-          7462
-        ],
-        "boots": [
-          31088,
-          13239,
-          11840
-        ],
-        "ring": [
-          28307,
-          11773
-        ],
-        "ammo": [
-          22947,
-          22945
-        ]
-      },
-      "inventory": [
-        {
-          "id": 23694,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 185,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 952,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13652,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 5343,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 566,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 25818,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 27281,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "hespori_mage": {
-      "id": "hespori_mage",
-      "name": "Hespori (Mage)",
-      "category": "Bossing",
-      "style": "Magic",
-      "slots": {
-        "head": [
-          21018,
-          26231,
-          4708,
-          4856,
-          4857,
-          4858,
-          4859,
-          4860,
-          11663
-        ],
-        "neck": [
-          12002,
-          34428,
-          34425,
-          6585
-        ],
-        "cape": [
-          21793
-        ],
-        "body": [
-          21021,
-          26233,
-          4712,
-          4868,
-          4869,
-          4870,
-          4871,
-          4872,
-          13072
-        ],
-        "legs": [
-          21024,
-          26235,
-          4714,
-          4874,
-          4875,
-          4876,
-          4877,
-          4878,
-          13073
-        ],
-        "weapon": [
-          30634,
-          11998,
-          11791,
-          27633,
-          4710,
-          4675
-        ],
-        "shield": [
-          6889
-        ],
-        "hands": [
-          31106,
-          19544,
-          8842
-        ],
-        "boots": [
-          31088,
-          13235,
-          6920,
-          29806
-        ],
-        "ring": [
-          28313,
-          11770
-        ],
-        "ammo": [
-          22947,
-          22945
-        ]
-      },
-      "inventory": [
-        {
-          "id": 185,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 952,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 5343,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12791,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
     "slayer_custodian_stalker_ranged": {
       "id": "slayer_custodian_stalker_ranged",
       "name": "Custodian stalker (Ranged)",
@@ -50299,14 +50188,14 @@
           11889
         ],
         "shield": [
-          34719,
           22322,
           23630,
           24749,
           25075,
           12954,
           19722,
-          20140
+          20140,
+          34719
         ],
         "hands": [
           22981,
@@ -51288,12 +51177,16 @@
         ],
         "shield": [
           25985,
+          6889,
+          11924,
+          25818,
           6279
         ],
         "hands": [
           31106,
           19544,
-          7462
+          7462,
+          11126
         ],
         "boots": [
           4097,
@@ -51655,7 +51548,9 @@
           4170
         ],
         "shield": [
-          34719
+          34719,
+          21000,
+          11926
         ],
         "ammo": [
           22947,
@@ -51989,403 +51884,6 @@
         }
       ]
     },
-    "slayer_dark_beast_melee": {
-      "id": "slayer_dark_beast_melee",
-      "name": "Dark beast (Melee)",
-      "category": "Slayer",
-      "style": "Melee",
-      "slots": {
-        "shield": [
-          22322,
-          23630,
-          24749,
-          25075,
-          12954,
-          19722,
-          20140
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          22981,
-          7462,
-          11133
-        ],
-        "boots": [
-          31088,
-          13239,
-          11840,
-          29806,
-          28805,
-          21733
-        ],
-        "ring": [
-          28307,
-          11773,
-          25975
-        ],
-        "head": [
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076
-        ],
-        "cape": [
-          21295,
-          6570,
-          13124
-        ],
-        "body": [
-          29932,
-          26384,
-          11832,
-          29280
-        ],
-        "legs": [
-          29935,
-          26386,
-          11834,
-          29283
-        ],
-        "weapon": [
-          22325,
-          22486,
-          28338,
-          22324,
-          26219,
-          29796,
-          12006,
-          11889,
-          4151
-        ],
-        "neck": [
-          29801,
-          19553,
-          1725,
-          6585,
-          1704
-        ],
-        "special": [
-          13652,
-          29577,
-          27690,
-          5698
-        ]
-      },
-      "inventory": [
-        {
-          "id": 11806,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12695,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2436,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2440,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 18,
-          "optional": false
-        },
-        {
-          "id": 3024,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12791,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 562,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 560,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 565,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 11866,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13116,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 22986,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6714,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12601,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "slayer_dark_beast_melee_prayer_bonus": {
-      "id": "slayer_dark_beast_melee_prayer_bonus",
-      "name": "Dark beast (Melee (Prayer bonus))",
-      "category": "Slayer",
-      "style": "Melee",
-      "slots": {
-        "shield": [
-          22322,
-          23630,
-          24749,
-          25075,
-          12954,
-          19722,
-          20140,
-          31081,
-          11283,
-          11284,
-          33186
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          22981,
-          7462,
-          11133,
-          11126,
-          21736
-        ],
-        "boots": [
-          31088,
-          13239,
-          28805,
-          29806,
-          21733,
-          11840,
-          22954
-        ],
-        "ring": [
-          28307,
-          11773,
-          12601,
-          22975,
-          25975
-        ],
-        "head": [
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          23230,
-          12931,
-          10828,
-          3751
-        ],
-        "cape": [
-          21295,
-          6570,
-          13124
-        ],
-        "body": [
-          28809,
-          9674,
-          5575,
-          544
-        ],
-        "legs": [
-          28811,
-          9676,
-          5576,
-          542
-        ],
-        "weapon": [
-          22325,
-          22486,
-          28338,
-          22324,
-          26219,
-          29796,
-          12006,
-          11889,
-          4151
-        ],
-        "neck": [
-          29801,
-          19553,
-          22986,
-          6585,
-          1704,
-          12257
-        ],
-        "special": [
-          11806,
-          13652,
-          29577,
-          27690,
-          5698
-        ]
-      },
-      "inventory": [
-        {
-          "id": 11806,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12695,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2436,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2440,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 18,
-          "optional": false
-        },
-        {
-          "id": 3024,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12791,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 562,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 560,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 565,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 11866,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13116,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 22986,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6714,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12601,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
     "chaos_fanatic_ranged": {
       "id": "chaos_fanatic_ranged",
       "name": "Chaos Fanatic (Ranged)",
@@ -52633,6 +52131,7 @@
         ],
         "neck": [
           12002,
+          34428,
           1704,
           22986
         ],
@@ -52651,8 +52150,11 @@
           30070,
           22323,
           12899,
+          30634,
           11905,
-          30634
+          11998,
+          28585,
+          1397
         ],
         "shield": [
           1540,
@@ -57549,6 +57051,521 @@
         }
       ]
     },
+    "hespori_entry_level": {
+      "id": "hespori_entry_level",
+      "name": "Hespori (Entry level)",
+      "category": "Bossing",
+      "style": "Melee",
+      "slots": {
+        "special": [
+          1215
+        ],
+        "head": [
+          10828,
+          3751
+        ],
+        "neck": [
+          6585,
+          1725,
+          1704
+        ],
+        "cape": [
+          6570,
+          29289
+        ],
+        "body": [
+          29022,
+          29043,
+          29067,
+          29846,
+          4720,
+          4892,
+          4893,
+          4894,
+          4895,
+          4896,
+          25515,
+          2503
+        ],
+        "legs": [
+          29025,
+          29045,
+          29070,
+          29847,
+          4751,
+          4970,
+          4971,
+          4972,
+          4973,
+          4722,
+          4898,
+          4899,
+          4900,
+          4901,
+          4759,
+          4994,
+          4995,
+          4996,
+          4997,
+          4730,
+          4922,
+          4923,
+          4924,
+          4925,
+          4974,
+          4902,
+          4998,
+          4926,
+          23633,
+          2497
+        ],
+        "weapon": [
+          28810,
+          4587
+        ],
+        "shield": [
+          12954,
+          19722,
+          20140,
+          8850
+        ],
+        "hands": [
+          7462,
+          11126
+        ],
+        "boots": [
+          11840,
+          29286,
+          3105
+        ],
+        "ring": [
+          11773,
+          11772
+        ],
+        "ammo": [
+          22947,
+          22945
+        ]
+      },
+      "inventory": [
+        {
+          "id": 863,
+          "qty": 12,
+          "optional": false
+        },
+        {
+          "id": 12701,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2446,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 952,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1215,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 5343,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 25818,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12791,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "hespori_best_in_slot": {
+      "id": "hespori_best_in_slot",
+      "name": "Hespori (Best-in-slot)",
+      "category": "Bossing",
+      "style": "Melee",
+      "slots": {
+        "special": [
+          13652,
+          29577,
+          1215,
+          27690
+        ],
+        "head": [
+          26382,
+          29929,
+          23230
+        ],
+        "neck": [
+          29801,
+          19553
+        ],
+        "cape": [
+          21295,
+          6570
+        ],
+        "body": [
+          29932,
+          26384,
+          29022,
+          29043,
+          29067,
+          29846
+        ],
+        "legs": [
+          29935,
+          26386,
+          29025,
+          29045,
+          29070,
+          29847
+        ],
+        "weapon": [
+          22325,
+          22486,
+          12006,
+          29796,
+          28338,
+          4151
+        ],
+        "shield": [
+          22322,
+          23630,
+          24749,
+          25075,
+          12954,
+          19722,
+          20140
+        ],
+        "hands": [
+          22981,
+          7462
+        ],
+        "boots": [
+          31088,
+          13239,
+          11840
+        ],
+        "ring": [
+          28307,
+          11773
+        ],
+        "ammo": [
+          22947,
+          22945
+        ]
+      },
+      "inventory": [
+        {
+          "id": 23694,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 185,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 952,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13652,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 5343,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 566,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 25818,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 27281,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "hespori_mage": {
+      "id": "hespori_mage",
+      "name": "Hespori (Mage)",
+      "category": "Bossing",
+      "style": "Magic",
+      "slots": {
+        "head": [
+          21018,
+          26231,
+          4708,
+          4856,
+          4857,
+          4858,
+          4859,
+          4860,
+          11663
+        ],
+        "neck": [
+          12002,
+          34428,
+          34425,
+          6585
+        ],
+        "cape": [
+          21793
+        ],
+        "body": [
+          21021,
+          26233,
+          4712,
+          4868,
+          4869,
+          4870,
+          4871,
+          4872,
+          13072
+        ],
+        "legs": [
+          21024,
+          26235,
+          4714,
+          4874,
+          4875,
+          4876,
+          4877,
+          4878,
+          13073
+        ],
+        "weapon": [
+          30634,
+          11998,
+          11791,
+          27633,
+          4710,
+          4675
+        ],
+        "shield": [
+          6889
+        ],
+        "hands": [
+          31106,
+          19544,
+          8842
+        ],
+        "boots": [
+          31088,
+          13235,
+          6920,
+          29806
+        ],
+        "ring": [
+          28313,
+          11770
+        ],
+        "ammo": [
+          22947,
+          22945
+        ]
+      },
+      "inventory": [
+        {
+          "id": 185,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 952,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 5343,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12791,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
     "yama_melee": {
       "id": "yama_melee",
       "name": "Yama (Melee)",
@@ -60860,10 +60877,10 @@
           11283,
           11284,
           33186,
-          21895,
           12821,
           12825,
-          12831
+          12831,
+          1187
         ],
         "ammo": [
           22947,
@@ -66245,10 +66262,12 @@
           2497
         ],
         "weapon": [
+          34681,
           12926,
           20997,
           25865,
-          26374
+          28869,
+          861
         ],
         "shield": [
           21000,
@@ -66257,17 +66276,17 @@
           11926
         ],
         "ammo": [
+          34696,
           22947,
-          33595,
-          21944,
-          21326,
-          9242,
           20220,
           20223,
           20226,
           20229,
           20232,
-          20235
+          20235,
+          33595,
+          21326,
+          28878
         ],
         "hands": [
           26235,
@@ -66283,6 +66302,9 @@
         "ring": [
           28310,
           11771
+        ],
+        "special": [
+          12926
         ]
       },
       "inventory": [
@@ -69076,7 +69098,8 @@
           853,
           849,
           843,
-          841
+          841,
+          34772
         ],
         "ammo": [
           890,
@@ -71116,6 +71139,7 @@
         ],
         "neck": [
           1725,
+          1731,
           1478,
           1729,
           1718
@@ -71158,7 +71182,6 @@
           1059
         ],
         "boots": [
-          4129,
           1061
         ]
       },
@@ -73636,12 +73659,14 @@
           23979
         ],
         "weapon": [
-          12926,
+          34681,
           20997,
+          12926,
           25865
         ],
         "ammo": [
           33595,
+          34696,
           11230,
           25849,
           22947
@@ -81688,6 +81713,118 @@
         },
         {
           "id": 556,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "guide_maul_s_ironman_guide_tank": {
+      "id": "guide_maul_s_ironman_guide_tank",
+      "name": "Guide:Maul's Ironman Guide (Tank)",
+      "category": "Bossing",
+      "style": "Melee",
+      "slots": {
+        "head": [
+          4753,
+          4976,
+          4977,
+          4978,
+          4979,
+          4980,
+          23636,
+          4724,
+          4904,
+          4905,
+          4906,
+          4907,
+          4908,
+          23638,
+          4745,
+          4952,
+          4953,
+          4954,
+          4955,
+          4956,
+          23637,
+          4716,
+          4880,
+          4881,
+          4882,
+          4883,
+          4884,
+          23639
+        ],
+        "body": [
+          4720,
+          4892,
+          4893,
+          4894,
+          4895,
+          4896,
+          25515,
+          4749,
+          4964,
+          4965,
+          4966,
+          4967,
+          4968,
+          4728,
+          4916,
+          4917,
+          4918,
+          4919,
+          4920,
+          4757,
+          4988,
+          4989,
+          4990,
+          4991,
+          4992,
+          27190
+        ],
+        "legs": [
+          4759,
+          4994,
+          4995,
+          4996,
+          4997,
+          4998,
+          23635,
+          4722,
+          4898,
+          4899,
+          4900,
+          4901,
+          4902,
+          23633,
+          4751,
+          4970,
+          4971,
+          4972,
+          4973,
+          4974,
+          23634,
+          4730,
+          4922,
+          4923,
+          4924,
+          4925,
+          4926
+        ]
+      },
+      "inventory": [
+        {
+          "id": 565,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 564,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 561,
           "qty": 1,
           "optional": false
         }
