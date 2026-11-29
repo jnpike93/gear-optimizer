@@ -1,6 +1,6 @@
 {
-  "version": 20261122,
-  "last_updated": "2026-11-22T05:57:45.316Z",
+  "version": 20261129,
+  "last_updated": "2026-11-29T06:40:07.050Z",
   "activities": {
     "k_ril_tsutsaroth_ranged": {
       "id": "k_ril_tsutsaroth_ranged",
@@ -5106,1047 +5106,6 @@
         },
         {
           "id": 30070,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "mithril_dragon_melee": {
-      "id": "mithril_dragon_melee",
-      "name": "Mithril dragon (Melee)",
-      "category": "Bossing",
-      "style": "Melee",
-      "slots": {
-        "head": [
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          26382,
-          23230,
-          12931,
-          10828
-        ],
-        "neck": [
-          29801,
-          19553,
-          6585,
-          1704
-        ],
-        "cape": [
-          21295,
-          6570,
-          13124
-        ],
-        "body": [
-          26384,
-          29013,
-          29039,
-          29058,
-          29832,
-          11832,
-          4736,
-          4940,
-          4941,
-          4942,
-          4943,
-          4944,
-          12492,
-          2503
-        ],
-        "legs": [
-          26386,
-          29025,
-          29045,
-          29070,
-          29847,
-          11834,
-          4740,
-          4946,
-          4947,
-          4948,
-          4949,
-          4950,
-          13073,
-          8840,
-          12494
-        ],
-        "weapon": [
-          22978,
-          26219,
-          22324,
-          11889,
-          27690,
-          13265,
-          31248,
-          29796
-        ],
-        "shield": [
-          22322,
-          23630,
-          24749,
-          25075,
-          21978,
-          12954,
-          19722,
-          20140,
-          11283,
-          11284,
-          33186,
-          1540,
-          28731
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          22981,
-          7462,
-          11133
-        ],
-        "boots": [
-          31088,
-          13239,
-          11840,
-          21733,
-          21643
-        ],
-        "ring": [
-          28307,
-          11773,
-          22975,
-          25975,
-          19550,
-          12605
-        ],
-        "special": [
-          29577,
-          27690,
-          13652,
-          26219
-        ]
-      },
-      "inventory": [
-        {
-          "id": 3853,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 8013,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 22209,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "mithril_dragon_magic": {
-      "id": "mithril_dragon_magic",
-      "name": "Mithril dragon (Magic)",
-      "category": "Bossing",
-      "style": "Magic",
-      "slots": {
-        "head": [
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          21018,
-          26231,
-          4708,
-          4856,
-          4857,
-          4858,
-          4859,
-          4860,
-          29034,
-          29053,
-          29079,
-          29845,
-          25413
-        ],
-        "neck": [
-          12002,
-          34428,
-          34419,
-          6585,
-          1704
-        ],
-        "cape": [
-          13124
-        ],
-        "body": [
-          21021,
-          26233,
-          4712,
-          4868,
-          4869,
-          4870,
-          4871,
-          4872,
-          25404,
-          6916
-        ],
-        "legs": [
-          21024,
-          26235,
-          4714,
-          4874,
-          4875,
-          4876,
-          4877,
-          4878,
-          25416,
-          6924
-        ],
-        "weapon": [
-          27275,
-          30070,
-          21006,
-          22323,
-          12899,
-          12000,
-          11905,
-          30634,
-          4710
-        ],
-        "shield": [
-          25985,
-          21978,
-          12825,
-          21634,
-          1540,
-          28731
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          31106,
-          19544,
-          7462,
-          11133
-        ],
-        "boots": [
-          31088,
-          13235,
-          6920,
-          29806,
-          25410,
-          2579
-        ],
-        "ring": [
-          28313,
-          11770,
-          22975,
-          28325
-        ]
-      },
-      "inventory": [
-        {
-          "id": 3853,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 8013,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 27641,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 22209,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12791,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "mithril_dragon_ranged": {
-      "id": "mithril_dragon_ranged",
-      "name": "Mithril dragon (Ranged)",
-      "category": "Bossing",
-      "style": "Ranged",
-      "slots": {
-        "head": [
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          27226,
-          11826,
-          4732,
-          4928,
-          4929,
-          4930,
-          4931,
-          4932,
-          12496
-        ],
-        "neck": [
-          33639,
-          19547,
-          6585,
-          1704
-        ],
-        "cape": [
-          28951,
-          28952,
-          28953,
-          22109,
-          10499
-        ],
-        "body": [
-          27229,
-          11828,
-          4736,
-          4940,
-          4941,
-          4942,
-          4943,
-          4944,
-          12492,
-          2503
-        ],
-        "legs": [
-          27232,
-          11830,
-          4740,
-          4946,
-          4947,
-          4948,
-          4949,
-          4950,
-          12494,
-          2497
-        ],
-        "weapon": [
-          21902,
-          28869,
-          26374,
-          11785,
-          9185
-        ],
-        "shield": [
-          22002,
-          22003,
-          1540,
-          28731
-        ],
-        "ammo": [
-          21946,
-          9243,
-          28878,
-          28869,
-          28872,
-          21944,
-          9242,
-          21316
-        ],
-        "hands": [
-          26235,
-          7462,
-          12490,
-          2491
-        ],
-        "boots": [
-          31088,
-          13237,
-          2577,
-          19921,
-          22954
-        ],
-        "ring": [
-          28310,
-          11771,
-          22975,
-          19550,
-          28325
-        ]
-      },
-      "inventory": [
-        {
-          "id": 3853,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 8013,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23733,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23733,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 11951,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "mithril_dragon_melee_tank": {
-      "id": "mithril_dragon_melee_tank",
-      "name": "Mithril dragon (Melee tank)",
-      "category": "Bossing",
-      "style": "Melee",
-      "slots": {
-        "head": [
-          22326,
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          26382,
-          23230,
-          4753,
-          4976,
-          4977,
-          4978,
-          4979,
-          4980,
-          23636
-        ],
-        "neck": [
-          29801,
-          6585,
-          19553,
-          1704
-        ],
-        "cape": [
-          21295,
-          6570
-        ],
-        "body": [
-          22327,
-          26384,
-          4749,
-          4964,
-          4965,
-          4966,
-          4967,
-          4968,
-          11832
-        ],
-        "legs": [
-          22328,
-          26386,
-          4759,
-          4994,
-          4995,
-          4996,
-          4997,
-          4998,
-          23635,
-          11834
-        ],
-        "weapon": [
-          26219,
-          22978,
-          22324,
-          11889,
-          13265
-        ],
-        "shield": [
-          12817,
-          21978,
-          11283,
-          11284,
-          33186,
-          1540,
-          28731
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          7462,
-          11133,
-          22981
-        ],
-        "boots": [
-          28805,
-          21733,
-          31088,
-          13239,
-          11840
-        ],
-        "ring": [
-          19550,
-          22975,
-          28307,
-          11773,
-          12605
-        ],
-        "special": [
-          11806,
-          27690,
-          13652,
-          26219
-        ]
-      },
-      "inventory": [
-        {
-          "id": 12791,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 22209,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 22209,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
           "qty": 1,
           "optional": false
         }
@@ -26318,6 +25277,344 @@
         }
       ]
     },
+    "brutal_black_dragon_ranged": {
+      "id": "brutal_black_dragon_ranged",
+      "name": "Brutal black dragon (Ranged)",
+      "category": "Bossing",
+      "style": "Ranged",
+      "slots": {
+        "head": [
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          27226,
+          11664,
+          23971,
+          30073,
+          12496,
+          3749
+        ],
+        "neck": [
+          33639,
+          19547,
+          6585,
+          1704
+        ],
+        "cape": [
+          28951,
+          28952,
+          28953,
+          22109,
+          10499
+        ],
+        "body": [
+          27229,
+          13072,
+          23975,
+          30076,
+          12492,
+          4736,
+          4940,
+          4941,
+          4942,
+          4943,
+          4944,
+          2503
+        ],
+        "weapon": [
+          20997,
+          21902,
+          25865,
+          28869,
+          11785,
+          9185
+        ],
+        "shield": [
+          21000,
+          22002,
+          22003,
+          11926,
+          1540,
+          28731
+        ],
+        "legs": [
+          27232,
+          13073,
+          23979,
+          30079,
+          12494,
+          4740,
+          4946,
+          4947,
+          4948,
+          4949,
+          4950,
+          2497
+        ],
+        "hands": [
+          26235,
+          8842,
+          7462,
+          12490,
+          2491
+        ],
+        "boots": [
+          31088,
+          13237,
+          2577,
+          19921,
+          29806
+        ],
+        "ring": [
+          28310,
+          11771,
+          22975,
+          28325,
+          12601,
+          19550,
+          2572
+        ],
+        "ammo": [
+          33595,
+          21946,
+          28878,
+          9243,
+          9144,
+          21316,
+          9143,
+          11875
+        ]
+      },
+      "inventory": [
+        {
+          "id": 23733,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11951,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13441,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13441,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8013,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 27281,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "brutal_black_dragon_magic": {
+      "id": "brutal_black_dragon_magic",
+      "name": "Brutal black dragon (Magic)",
+      "category": "Bossing",
+      "style": "Magic",
+      "slots": {
+        "head": [
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          21018,
+          26231,
+          4708,
+          4856,
+          4857,
+          4858,
+          4859,
+          4860,
+          4089
+        ],
+        "neck": [
+          12002,
+          6585,
+          22986,
+          1704
+        ],
+        "cape": [
+          13124
+        ],
+        "body": [
+          21021,
+          26233,
+          4712,
+          4868,
+          4869,
+          4870,
+          4871,
+          4872,
+          29031,
+          29051,
+          29076,
+          29840,
+          6916,
+          24291,
+          20517,
+          4091
+        ],
+        "legs": [
+          21024,
+          26235,
+          4714,
+          4874,
+          4875,
+          4876,
+          4877,
+          4878,
+          29037,
+          29055,
+          29082,
+          29842,
+          25416,
+          20520,
+          4093
+        ],
+        "weapon": [
+          27275,
+          30070,
+          12000,
+          30634,
+          12899,
+          22323
+        ],
+        "shield": [
+          25985,
+          21634,
+          25818
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ],
+        "hands": [
+          31106,
+          19544,
+          7462,
+          11133,
+          21183,
+          21177
+        ],
+        "boots": [
+          31088,
+          13235,
+          6920,
+          29806,
+          22954,
+          25410
+        ],
+        "ring": [
+          28313,
+          11770,
+          22975,
+          28325,
+          12601,
+          2572
+        ]
+      },
+      "inventory": [
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11951,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22986,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13441,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13441,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 27641,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 563,
+          "qty": 1000,
+          "optional": false
+        },
+        {
+          "id": 27281,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
     "tormented_demon_melee_switch": {
       "id": "tormented_demon_melee_switch",
       "name": "Tormented Demon (Melee switch)",
@@ -30789,6 +30086,1047 @@
         },
         {
           "id": 27281,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "mithril_dragon_melee": {
+      "id": "mithril_dragon_melee",
+      "name": "Mithril dragon (Melee)",
+      "category": "Bossing",
+      "style": "Melee",
+      "slots": {
+        "head": [
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          26382,
+          23230,
+          12931,
+          10828
+        ],
+        "neck": [
+          29801,
+          19553,
+          6585,
+          1704
+        ],
+        "cape": [
+          21295,
+          6570,
+          13124
+        ],
+        "body": [
+          26384,
+          29013,
+          29039,
+          29058,
+          29832,
+          11832,
+          4736,
+          4940,
+          4941,
+          4942,
+          4943,
+          4944,
+          12492,
+          2503
+        ],
+        "legs": [
+          26386,
+          29025,
+          29045,
+          29070,
+          29847,
+          11834,
+          4740,
+          4946,
+          4947,
+          4948,
+          4949,
+          4950,
+          13073,
+          8840,
+          12494
+        ],
+        "weapon": [
+          22978,
+          26219,
+          22324,
+          11889,
+          27690,
+          13265,
+          31248,
+          29796
+        ],
+        "shield": [
+          22322,
+          23630,
+          24749,
+          25075,
+          21978,
+          12954,
+          19722,
+          20140,
+          11283,
+          11284,
+          33186,
+          1540,
+          28731
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ],
+        "hands": [
+          22981,
+          7462,
+          11133
+        ],
+        "boots": [
+          31088,
+          13239,
+          11840,
+          21733,
+          21643
+        ],
+        "ring": [
+          28307,
+          11773,
+          22975,
+          25975,
+          19550,
+          12605
+        ],
+        "special": [
+          29577,
+          27690,
+          13652,
+          26219
+        ]
+      },
+      "inventory": [
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8013,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23685,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23685,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22209,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "mithril_dragon_magic": {
+      "id": "mithril_dragon_magic",
+      "name": "Mithril dragon (Magic)",
+      "category": "Bossing",
+      "style": "Magic",
+      "slots": {
+        "head": [
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          21018,
+          26231,
+          4708,
+          4856,
+          4857,
+          4858,
+          4859,
+          4860,
+          29034,
+          29053,
+          29079,
+          29845,
+          25413
+        ],
+        "neck": [
+          12002,
+          34428,
+          34419,
+          6585,
+          1704
+        ],
+        "cape": [
+          13124
+        ],
+        "body": [
+          21021,
+          26233,
+          4712,
+          4868,
+          4869,
+          4870,
+          4871,
+          4872,
+          25404,
+          6916
+        ],
+        "legs": [
+          21024,
+          26235,
+          4714,
+          4874,
+          4875,
+          4876,
+          4877,
+          4878,
+          25416,
+          6924
+        ],
+        "weapon": [
+          27275,
+          30070,
+          21006,
+          22323,
+          12899,
+          12000,
+          11905,
+          30634,
+          4710
+        ],
+        "shield": [
+          25985,
+          21978,
+          12825,
+          21634,
+          1540,
+          28731
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ],
+        "hands": [
+          31106,
+          19544,
+          7462,
+          11133
+        ],
+        "boots": [
+          31088,
+          13235,
+          6920,
+          29806,
+          25410,
+          2579
+        ],
+        "ring": [
+          28313,
+          11770,
+          22975,
+          28325
+        ]
+      },
+      "inventory": [
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8013,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 27641,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22209,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12791,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "mithril_dragon_ranged": {
+      "id": "mithril_dragon_ranged",
+      "name": "Mithril dragon (Ranged)",
+      "category": "Bossing",
+      "style": "Ranged",
+      "slots": {
+        "head": [
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          27226,
+          11826,
+          4732,
+          4928,
+          4929,
+          4930,
+          4931,
+          4932,
+          12496
+        ],
+        "neck": [
+          33639,
+          19547,
+          6585,
+          1704
+        ],
+        "cape": [
+          28951,
+          28952,
+          28953,
+          22109,
+          10499
+        ],
+        "body": [
+          27229,
+          11828,
+          4736,
+          4940,
+          4941,
+          4942,
+          4943,
+          4944,
+          12492,
+          2503
+        ],
+        "legs": [
+          27232,
+          11830,
+          4740,
+          4946,
+          4947,
+          4948,
+          4949,
+          4950,
+          12494,
+          2497
+        ],
+        "weapon": [
+          21902,
+          28869,
+          26374,
+          11785,
+          9185
+        ],
+        "shield": [
+          22002,
+          22003,
+          1540,
+          28731
+        ],
+        "ammo": [
+          21946,
+          9243,
+          28878,
+          28869,
+          28872,
+          21944,
+          9242,
+          21316
+        ],
+        "hands": [
+          26235,
+          7462,
+          12490,
+          2491
+        ],
+        "boots": [
+          31088,
+          13237,
+          2577,
+          19921,
+          22954
+        ],
+        "ring": [
+          28310,
+          11771,
+          22975,
+          19550,
+          28325
+        ]
+      },
+      "inventory": [
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8013,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23733,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23733,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11951,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "mithril_dragon_melee_tank": {
+      "id": "mithril_dragon_melee_tank",
+      "name": "Mithril dragon (Melee tank)",
+      "category": "Bossing",
+      "style": "Melee",
+      "slots": {
+        "head": [
+          22326,
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          26382,
+          23230,
+          4753,
+          4976,
+          4977,
+          4978,
+          4979,
+          4980,
+          23636
+        ],
+        "neck": [
+          29801,
+          6585,
+          19553,
+          1704
+        ],
+        "cape": [
+          21295,
+          6570
+        ],
+        "body": [
+          22327,
+          26384,
+          4749,
+          4964,
+          4965,
+          4966,
+          4967,
+          4968,
+          11832
+        ],
+        "legs": [
+          22328,
+          26386,
+          4759,
+          4994,
+          4995,
+          4996,
+          4997,
+          4998,
+          23635,
+          11834
+        ],
+        "weapon": [
+          26219,
+          22978,
+          22324,
+          11889,
+          13265
+        ],
+        "shield": [
+          12817,
+          21978,
+          11283,
+          11284,
+          33186,
+          1540,
+          28731
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ],
+        "hands": [
+          7462,
+          11133,
+          22981
+        ],
+        "boots": [
+          28805,
+          21733,
+          31088,
+          13239,
+          11840
+        ],
+        "ring": [
+          19550,
+          22975,
+          28307,
+          11773,
+          12605
+        ],
+        "special": [
+          11806,
+          27690,
+          13652,
+          26219
+        ]
+      },
+      "inventory": [
+        {
+          "id": 12791,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2434,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23685,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23685,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22209,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22209,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 391,
           "qty": 1,
           "optional": false
         }
@@ -37193,6 +37531,293 @@
         }
       ]
     },
+    "lava_dragon_magic": {
+      "id": "lava_dragon_magic",
+      "name": "Lava dragon (Magic)",
+      "category": "Bossing",
+      "style": "Magic",
+      "slots": {
+        "head": [
+          25413,
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          10828,
+          13385
+        ],
+        "neck": [
+          12002,
+          34428,
+          1704,
+          22986
+        ],
+        "cape": [
+          13124
+        ],
+        "body": [
+          25404,
+          13387
+        ],
+        "legs": [
+          25416,
+          13389
+        ],
+        "weapon": [
+          30070,
+          22323,
+          12899,
+          30634,
+          11905,
+          11998,
+          28585,
+          1397
+        ],
+        "shield": [
+          1540,
+          28731,
+          22209
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ],
+        "hands": [
+          31106,
+          19544,
+          7462
+        ],
+        "boots": [
+          25410,
+          4097
+        ],
+        "ring": [
+          2572,
+          28325
+        ]
+      },
+      "inventory": [
+        {
+          "id": 21802,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23673,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 946,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "lava_dragon_ranged": {
+      "id": "lava_dragon_ranged",
+      "name": "Lava dragon (Ranged)",
+      "category": "Bossing",
+      "style": "Ranged",
+      "slots": {
+        "head": [
+          12512,
+          3749
+        ],
+        "neck": [
+          33639,
+          19547,
+          1704
+        ],
+        "cape": [
+          22109,
+          13124,
+          10499
+        ],
+        "body": [
+          12508,
+          2503
+        ],
+        "legs": [
+          12510,
+          2497
+        ],
+        "weapon": [
+          21902
+        ],
+        "shield": [
+          21000,
+          22002,
+          22003,
+          11926,
+          1540,
+          28731
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235,
+          9144
+        ],
+        "hands": [
+          7462,
+          12506,
+          2491
+        ],
+        "boots": [
+          31088,
+          13237,
+          2577,
+          19930,
+          6328
+        ],
+        "ring": [
+          2572
+        ]
+      },
+      "inventory": [
+        {
+          "id": 21802,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23673,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 946,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "lava_dragon_melee": {
+      "id": "lava_dragon_melee",
+      "name": "Lava dragon (Melee)",
+      "category": "Bossing",
+      "style": "Melee",
+      "slots": {
+        "head": [
+          11865,
+          11864,
+          19641,
+          19645,
+          19649,
+          21266,
+          21888,
+          23075,
+          24444,
+          25179,
+          25916,
+          28076,
+          10828
+        ],
+        "neck": [
+          1725,
+          1704
+        ],
+        "cape": [
+          21295,
+          22114,
+          29289
+        ],
+        "body": [
+          29280,
+          10551,
+          2503
+        ],
+        "legs": [
+          29283,
+          2497
+        ],
+        "shield": [
+          22322,
+          23630,
+          24749,
+          25075,
+          12954,
+          19722,
+          20140,
+          11283,
+          11284,
+          33186,
+          1540,
+          28731
+        ],
+        "ammo": [
+          22947,
+          20220,
+          20223,
+          20226,
+          20229,
+          20232,
+          20235
+        ],
+        "hands": [
+          7462,
+          11126
+        ],
+        "boots": [
+          11840,
+          29286,
+          3105
+        ],
+        "ring": [
+          2572
+        ]
+      },
+      "inventory": [
+        {
+          "id": 21802,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23673,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 946,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
     "grotesque_guardians_melee": {
       "id": "grotesque_guardians_melee",
       "name": "Grotesque Guardians (Melee)",
@@ -37455,6 +38080,7 @@
         ],
         "weapon": [
           27610,
+          12926,
           25865,
           29000,
           28869,
@@ -37468,7 +38094,7 @@
         ],
         "ammo": [
           33595,
-          11212,
+          34696,
           22947,
           28991,
           28878,
@@ -39563,11 +40189,6 @@
         },
         {
           "id": 29304,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3024,
           "qty": 1,
           "optional": false
         },
@@ -45345,344 +45966,6 @@
         }
       ]
     },
-    "brutal_black_dragon_ranged": {
-      "id": "brutal_black_dragon_ranged",
-      "name": "Brutal black dragon (Ranged)",
-      "category": "Bossing",
-      "style": "Ranged",
-      "slots": {
-        "head": [
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          27226,
-          11664,
-          23971,
-          30073,
-          12496,
-          3749
-        ],
-        "neck": [
-          33639,
-          19547,
-          6585,
-          1704
-        ],
-        "cape": [
-          28951,
-          28952,
-          28953,
-          22109,
-          10499
-        ],
-        "body": [
-          27229,
-          13072,
-          23975,
-          30076,
-          12492,
-          4736,
-          4940,
-          4941,
-          4942,
-          4943,
-          4944,
-          2503
-        ],
-        "weapon": [
-          20997,
-          21902,
-          25865,
-          28869,
-          11785,
-          9185
-        ],
-        "shield": [
-          21000,
-          22002,
-          22003,
-          11926,
-          1540,
-          28731
-        ],
-        "legs": [
-          27232,
-          13073,
-          23979,
-          30079,
-          12494,
-          4740,
-          4946,
-          4947,
-          4948,
-          4949,
-          4950,
-          2497
-        ],
-        "hands": [
-          26235,
-          8842,
-          7462,
-          12490,
-          2491
-        ],
-        "boots": [
-          31088,
-          13237,
-          2577,
-          19921,
-          29806
-        ],
-        "ring": [
-          28310,
-          11771,
-          22975,
-          28325,
-          12601,
-          19550,
-          2572
-        ],
-        "ammo": [
-          33595,
-          21946,
-          28878,
-          9243,
-          9144,
-          21316,
-          9143,
-          11875
-        ]
-      },
-      "inventory": [
-        {
-          "id": 23733,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 11951,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13441,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13441,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 8013,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 27281,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "brutal_black_dragon_magic": {
-      "id": "brutal_black_dragon_magic",
-      "name": "Brutal black dragon (Magic)",
-      "category": "Bossing",
-      "style": "Magic",
-      "slots": {
-        "head": [
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          21018,
-          26231,
-          4708,
-          4856,
-          4857,
-          4858,
-          4859,
-          4860,
-          4089
-        ],
-        "neck": [
-          12002,
-          6585,
-          22986,
-          1704
-        ],
-        "cape": [
-          13124
-        ],
-        "body": [
-          21021,
-          26233,
-          4712,
-          4868,
-          4869,
-          4870,
-          4871,
-          4872,
-          29031,
-          29051,
-          29076,
-          29840,
-          6916,
-          24291,
-          20517,
-          4091
-        ],
-        "legs": [
-          21024,
-          26235,
-          4714,
-          4874,
-          4875,
-          4876,
-          4877,
-          4878,
-          29037,
-          29055,
-          29082,
-          29842,
-          25416,
-          20520,
-          4093
-        ],
-        "weapon": [
-          27275,
-          30070,
-          12000,
-          30634,
-          12899,
-          22323
-        ],
-        "shield": [
-          25985,
-          21634,
-          25818
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          31106,
-          19544,
-          7462,
-          11133,
-          21183,
-          21177
-        ],
-        "boots": [
-          31088,
-          13235,
-          6920,
-          29806,
-          22954,
-          25410
-        ],
-        "ring": [
-          28313,
-          11770,
-          22975,
-          28325,
-          12601,
-          2572
-        ]
-      },
-      "inventory": [
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 11951,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 22986,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13441,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13441,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 27641,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 563,
-          "qty": 1000,
-          "optional": false
-        },
-        {
-          "id": 27281,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
     "slayer_nechryael_magic": {
       "id": "slayer_nechryael_magic",
       "name": "Nechryael (Magic)",
@@ -47075,11 +47358,11 @@
           29834
         ],
         "weapon": [
+          34681,
           12926,
           25865,
           29000,
-          26374,
-          11785
+          26374
         ],
         "shield": [
           21000,
@@ -47089,8 +47372,9 @@
           32879
         ],
         "ammo": [
-          22947,
+          34696,
           21944,
+          22947,
           22945,
           28991
         ],
@@ -48920,9 +49204,9 @@
         }
       ]
     },
-    "maggot_king_mage": {
-      "id": "maggot_king_mage",
-      "name": "Maggot King (Mage)",
+    "maggot_king_magic": {
+      "id": "maggot_king_magic",
+      "name": "Maggot King (Magic)",
       "category": "Bossing",
       "style": "Magic",
       "slots": {
@@ -49143,9 +49427,9 @@
         }
       ]
     },
-    "maggot_king_range": {
-      "id": "maggot_king_range",
-      "name": "Maggot King (Range)",
+    "maggot_king_ranged": {
+      "id": "maggot_king_ranged",
+      "name": "Maggot King (Ranged)",
       "category": "Bossing",
       "style": "Ranged",
       "slots": {
@@ -50141,9 +50425,9 @@
           24419,
           29929,
           26382,
-          30321,
           23230,
           12931,
+          30321,
           11665
         ],
         "neck": [
@@ -50192,10 +50476,10 @@
           23630,
           24749,
           25075,
+          34719,
           12954,
           19722,
-          20140,
-          34719
+          20140
         ],
         "hands": [
           22981,
@@ -50221,37 +50505,62 @@
       },
       "inventory": [
         {
+          "id": 24420,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 24419,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 21295,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22325,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 24421,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22981,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 21003,
+          "qty": 1,
+          "optional": false
+        },
+        {
           "id": 12926,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 11889,
+          "id": 28801,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 6570,
+          "id": 23685,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 11665,
+          "id": 23733,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 13576,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12954,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13441,
+          "id": 26233,
           "qty": 1,
           "optional": false
         },
@@ -50266,7 +50575,12 @@
           "optional": false
         },
         {
-          "id": 13441,
+          "id": 31106,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12002,
           "qty": 1,
           "optional": false
         },
@@ -50276,27 +50590,12 @@
           "optional": false
         },
         {
-          "id": 12695,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2444,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
-          "qty": 1,
-          "optional": false
-        },
-        {
           "id": 3024,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 6685,
+          "id": 27610,
           "qty": 1,
           "optional": false
         },
@@ -50312,31 +50611,6 @@
         },
         {
           "id": 3024,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3024,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
           "qty": 1,
           "optional": false
         },
@@ -50351,7 +50625,7 @@
           "optional": false
         },
         {
-          "id": 12791,
+          "id": 27281,
           "qty": 1,
           "optional": false
         }
@@ -50372,8 +50646,7 @@
           29837,
           11664,
           13072,
-          13073,
-          23971
+          13073
         ],
         "neck": [
           33639,
@@ -50396,7 +50669,7 @@
           11828,
           30076,
           13072,
-          23975
+          2503
         ],
         "legs": [
           27232,
@@ -50408,15 +50681,14 @@
           11830,
           30079,
           13073,
-          23979
+          2497
         ],
         "weapon": [
           34681,
           12926,
           11785,
           21902,
-          9185,
-          25865
+          9185
         ],
         "shield": [
           21000,
@@ -50454,27 +50726,7 @@
       },
       "inventory": [
         {
-          "id": 13576,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 22981,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 26233,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 20997,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 29801,
+          "id": 29932,
           "qty": 1,
           "optional": false
         },
@@ -50484,32 +50736,17 @@
           "optional": false
         },
         {
-          "id": 12926,
+          "id": 13576,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 28801,
+          "id": 29935,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 23685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23733,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13441,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 13441,
+          "id": 29801,
           "qty": 1,
           "optional": false
         },
@@ -50520,6 +50757,36 @@
         },
         {
           "id": 2444,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4714,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4712,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12695,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2444,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12926,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3024,
           "qty": 1,
           "optional": false
         },
@@ -50651,8 +50918,7 @@
           7462
         ],
         "boots": [
-          31088,
-          13235
+          31088
         ],
         "ring": [
           28313,
@@ -50662,7 +50928,12 @@
       },
       "inventory": [
         {
-          "id": 29932,
+          "id": 24420,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 24419,
           "qty": 1,
           "optional": false
         },
@@ -50672,47 +50943,22 @@
           "optional": false
         },
         {
-          "id": 13576,
+          "id": 22325,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 29935,
+          "id": 24421,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 29801,
+          "id": 22981,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 12695,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2444,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 4714,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 4712,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 12695,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2444,
+          "id": 21003,
           "qty": 1,
           "optional": false
         },
@@ -50722,12 +50968,57 @@
           "optional": false
         },
         {
+          "id": 28801,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23685,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 23733,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 21021,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12695,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2444,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 31106,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 34428,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13441,
+          "qty": 1,
+          "optional": false
+        },
+        {
           "id": 3024,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 6685,
+          "id": 27610,
           "qty": 1,
           "optional": false
         },
@@ -50743,31 +51034,6 @@
         },
         {
           "id": 3024,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3024,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 6685,
           "qty": 1,
           "optional": false
         },
@@ -52101,280 +52367,6 @@
         },
         {
           "id": 19564,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "lava_dragon_magic": {
-      "id": "lava_dragon_magic",
-      "name": "Lava dragon (Magic)",
-      "category": "Bossing",
-      "style": "Magic",
-      "slots": {
-        "head": [
-          25413,
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          10828,
-          13385
-        ],
-        "neck": [
-          12002,
-          34428,
-          1704,
-          22986
-        ],
-        "cape": [
-          13124
-        ],
-        "body": [
-          25404,
-          13387
-        ],
-        "legs": [
-          25416,
-          13389
-        ],
-        "weapon": [
-          30070,
-          22323,
-          12899,
-          30634,
-          11905,
-          11998,
-          28585,
-          1397
-        ],
-        "shield": [
-          1540,
-          28731,
-          22209
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          31106,
-          19544,
-          7462
-        ],
-        "boots": [
-          25410,
-          4097
-        ],
-        "ring": [
-          2572,
-          28325
-        ]
-      },
-      "inventory": [
-        {
-          "id": 21802,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3853,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23673,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 946,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "lava_dragon_ranged": {
-      "id": "lava_dragon_ranged",
-      "name": "Lava dragon (Ranged)",
-      "category": "Bossing",
-      "style": "Ranged",
-      "slots": {
-        "head": [
-          12512,
-          3749
-        ],
-        "neck": [
-          33639,
-          19547,
-          1704
-        ],
-        "cape": [
-          22109,
-          13124,
-          10499
-        ],
-        "body": [
-          12508,
-          2503
-        ],
-        "legs": [
-          12510,
-          2497
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          7462,
-          12506,
-          2491
-        ],
-        "boots": [
-          31088,
-          13237,
-          2577,
-          19930
-        ],
-        "ring": [
-          2572
-        ]
-      },
-      "inventory": [
-        {
-          "id": 21802,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3853,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23673,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 946,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "lava_dragon_melee": {
-      "id": "lava_dragon_melee",
-      "name": "Lava dragon (Melee)",
-      "category": "Bossing",
-      "style": "Melee",
-      "slots": {
-        "head": [
-          11865,
-          11864,
-          19641,
-          19645,
-          19649,
-          21266,
-          21888,
-          23075,
-          24444,
-          25179,
-          25916,
-          28076,
-          10828
-        ],
-        "neck": [
-          1725,
-          1704
-        ],
-        "cape": [
-          21295,
-          22114,
-          29289
-        ],
-        "body": [
-          29280,
-          10551,
-          2503
-        ],
-        "legs": [
-          29283,
-          2497
-        ],
-        "shield": [
-          22322,
-          23630,
-          24749,
-          25075,
-          12954,
-          19722,
-          20140,
-          11283,
-          11284,
-          33186,
-          1540,
-          28731
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          7462,
-          11126
-        ],
-        "boots": [
-          11840,
-          29286,
-          3105
-        ],
-        "ring": [
-          2572
-        ]
-      },
-      "inventory": [
-        {
-          "id": 21802,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 3853,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 23673,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 946,
           "qty": 1,
           "optional": false
         }
@@ -60723,42 +60715,7 @@
       },
       "inventory": [
         {
-          "id": 23673,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 1353,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 590,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 20720,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 946,
-          "qty": 1,
-          "optional": false
-        },
-        {
           "id": 2347,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 391,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 11133,
           "qty": 1,
           "optional": false
         }
@@ -63393,6 +63350,11 @@
           "optional": false
         },
         {
+          "id": 2444,
+          "qty": 1,
+          "optional": false
+        },
+        {
           "id": 7208,
           "qty": 1,
           "optional": false
@@ -63497,6 +63459,11 @@
         },
         {
           "id": 2866,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2444,
           "qty": 1,
           "optional": false
         },
@@ -71483,12 +71450,22 @@
       },
       "inventory": [
         {
-          "id": 391,
+          "id": 23685,
           "qty": 1,
           "optional": false
         },
         {
-          "id": 25766,
+          "id": 2434,
+          "qty": 4,
+          "optional": false
+        },
+        {
+          "id": 3144,
+          "qty": 8,
+          "optional": false
+        },
+        {
+          "id": 8013,
           "qty": 1,
           "optional": false
         }
@@ -72618,6 +72595,897 @@
         },
         {
           "id": 12926,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "ironman_guide_slayer_early_game_magic": {
+      "id": "ironman_guide_slayer_early_game_magic",
+      "name": "Ironman Guide/Slayer (early game magic)",
+      "category": "Bossing",
+      "style": "Magic",
+      "slots": {
+        "head": [
+          3755,
+          4089,
+          662
+        ],
+        "neck": [
+          1727,
+          1731,
+          1478
+        ],
+        "body": [
+          4091,
+          577
+        ],
+        "legs": [
+          4093,
+          1033
+        ],
+        "weapon": [
+          1397,
+          1381
+        ],
+        "shield": [
+          6279
+        ],
+        "hands": [
+          7462,
+          4095
+        ],
+        "ring": [
+          2572,
+          2552,
+          2554,
+          2556,
+          2558,
+          2560,
+          2562,
+          2564,
+          2566
+        ]
+      },
+      "inventory": [
+        {
+          "id": 2436,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2440,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1639,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2552,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 772,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 9084,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1377,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1215,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8880,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1727,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11864,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11865,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8901,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 20220,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 10551,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29022,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29025,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 21304,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3105,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29286,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 7462,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1704,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1702,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 6570,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2572,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1645,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2570,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4587,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12954,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 28810,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 31248,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11875,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 28585,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 19493,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 20727,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4131,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11840,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4151,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11905,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12004,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13231,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13229,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13227,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29796,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29801,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12002,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22978,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "ironman_guide_slayer_early_game_ranged": {
+      "id": "ironman_guide_slayer_early_game_ranged",
+      "name": "Ironman Guide/Slayer (early game ranged)",
+      "category": "Bossing",
+      "style": "Ranged",
+      "slots": {
+        "head": [
+          3749,
+          1169
+        ],
+        "neck": [
+          34762,
+          1731,
+          1478
+        ],
+        "cape": [
+          10499
+        ],
+        "body": [
+          2503,
+          2501,
+          1135
+        ],
+        "legs": [
+          2497,
+          2495,
+          1099
+        ],
+        "weapon": [
+          861,
+          9185,
+          8880
+        ],
+        "ammo": [
+          892,
+          11875,
+          8882
+        ],
+        "hands": [
+          7462,
+          1065
+        ],
+        "boots": [
+          6328
+        ],
+        "ring": [
+          2572,
+          2552,
+          2554,
+          2556,
+          2558,
+          2560,
+          2562,
+          2564,
+          2566
+        ]
+      },
+      "inventory": [
+        {
+          "id": 2436,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2440,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1639,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2552,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 772,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 9084,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1377,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1215,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8880,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1727,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11864,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11865,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8901,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 20220,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 10551,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29022,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29025,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 21304,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3105,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29286,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 7462,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1704,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1702,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 6570,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2572,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1645,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2570,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4587,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12954,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 28810,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 31248,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11875,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 28585,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 19493,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 20727,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4131,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11840,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4151,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11905,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12004,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13231,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13229,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13227,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29796,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29801,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12002,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22978,
+          "qty": 1,
+          "optional": false
+        }
+      ]
+    },
+    "ironman_guide_slayer_early_game_melee": {
+      "id": "ironman_guide_slayer_early_game_melee",
+      "name": "Ironman Guide/Slayer (early game melee)",
+      "category": "Bossing",
+      "style": "Melee",
+      "slots": {
+        "head": [
+          10828,
+          3751,
+          1163
+        ],
+        "neck": [
+          1725,
+          1731,
+          1478
+        ],
+        "cape": [
+          6570
+        ],
+        "body": [
+          10551,
+          1127,
+          1113
+        ],
+        "legs": [
+          1079
+        ],
+        "weapon": [
+          4587,
+          1333,
+          1289
+        ],
+        "shield": [
+          8850,
+          1201
+        ],
+        "hands": [
+          7462
+        ],
+        "boots": [
+          3105
+        ],
+        "ring": [
+          11773,
+          2572,
+          2552,
+          2554,
+          2556,
+          2558,
+          2560,
+          2562,
+          2564,
+          2566
+        ],
+        "special": [
+          1215
+        ]
+      },
+      "inventory": [
+        {
+          "id": 2436,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2440,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1639,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2552,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3853,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 772,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 9084,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1377,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1215,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8880,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1727,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11864,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11865,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 8901,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 20220,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 10551,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29022,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29025,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 21304,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 3105,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29286,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 7462,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1704,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1702,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 6570,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2572,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 1645,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 2570,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4587,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12954,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 28810,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 31248,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11875,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 28585,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 19493,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 20727,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4131,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11840,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 4151,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 11905,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12004,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13231,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13229,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 13227,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29796,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 29801,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 12002,
+          "qty": 1,
+          "optional": false
+        },
+        {
+          "id": 22978,
           "qty": 1,
           "optional": false
         }
@@ -73843,82 +74711,6 @@
         },
         {
           "id": 19553,
-          "qty": 1,
-          "optional": false
-        }
-      ]
-    },
-    "why_fletch_redemption_strategy_at_wintertodt": {
-      "id": "why_fletch_redemption_strategy_at_wintertodt",
-      "name": "Why Fletch? (Redemption strategy at Wintertodt)",
-      "category": "Bossing",
-      "style": "Melee",
-      "slots": {
-        "head": [
-          28807,
-          10454
-        ],
-        "neck": [
-          22986,
-          22111,
-          10472,
-          1718
-        ],
-        "body": [
-          28809,
-          9674,
-          544
-        ],
-        "legs": [
-          28811,
-          9676,
-          542
-        ],
-        "weapon": [
-          20720
-        ],
-        "shield": [
-          7053
-        ],
-        "ammo": [
-          22947,
-          20220,
-          20223,
-          20226,
-          20229,
-          20232,
-          20235
-        ],
-        "hands": [
-          11133
-        ],
-        "boots": [
-          22954
-        ],
-        "ring": [
-          12601,
-          19550,
-          26815
-        ]
-      },
-      "inventory": [
-        {
-          "id": 23685,
-          "qty": 1,
-          "optional": false
-        },
-        {
-          "id": 2434,
-          "qty": 4,
-          "optional": false
-        },
-        {
-          "id": 3144,
-          "qty": 8,
-          "optional": false
-        },
-        {
-          "id": 8013,
           "qty": 1,
           "optional": false
         }
@@ -78697,6 +79489,7 @@
           23630,
           24749,
           25075,
+          34719,
           11283,
           11284,
           33186,
